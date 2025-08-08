@@ -1,0 +1,7 @@
+pandas
+fastapi
+torch
+transformers
+streamlit
+uvicorn
+cd e tab
